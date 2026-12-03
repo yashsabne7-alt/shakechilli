@@ -1,5 +1,0 @@
-
-User-agent: *
-Allow: /
-
-Sitemap: https://shakechilli.netlify.app/sitemap.xml
